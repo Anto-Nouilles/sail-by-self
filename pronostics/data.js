@@ -1,6 +1,6 @@
 // Fichier généré par generator/predict.py — ne pas éditer à la main.
 window.PRONOSTICS_DATA = {
- "generatedAt": "2026-11-30 17:52 UTC",
+ "generatedAt": "2026-12-02 00:45 UTC",
  "demo": false,
  "leagues": [
   {
@@ -25,102 +25,6 @@ window.PRONOSTICS_DATA = {
   }
  ],
  "picks": [
-  {
-   "date": "2026-11-30",
-   "league": "PD",
-   "leagueName": "Liga",
-   "match": "Espanyol — Getafe",
-   "model": "poisson",
-   "tip": "Victoire Espanyol",
-   "confidence": 58,
-   "odds": 1.73,
-   "score": null,
-   "status": "pending"
-  },
-  {
-   "date": "2026-11-30",
-   "league": "PD",
-   "leagueName": "Liga",
-   "match": "Espanyol — Getafe",
-   "model": "elo",
-   "tip": "Victoire Espanyol",
-   "confidence": 51,
-   "odds": 1.95,
-   "score": null,
-   "status": "pending"
-  },
-  {
-   "date": "2026-11-30",
-   "league": "SA",
-   "leagueName": "Serie A",
-   "match": "Lecce — Atalanta",
-   "model": "poisson",
-   "tip": "Victoire Atalanta",
-   "confidence": 54,
-   "odds": 1.84,
-   "score": null,
-   "status": "pending"
-  },
-  {
-   "date": "2026-11-30",
-   "league": "SA",
-   "leagueName": "Serie A",
-   "match": "Lecce — Atalanta",
-   "model": "elo",
-   "tip": "Victoire Lecce",
-   "confidence": 36,
-   "odds": 2.8,
-   "score": null,
-   "status": "pending"
-  },
-  {
-   "date": "2026-11-30",
-   "league": "SA",
-   "leagueName": "Serie A",
-   "match": "Cagliari — Milan",
-   "model": "poisson",
-   "tip": "Victoire Milan",
-   "confidence": 67,
-   "odds": 1.49,
-   "score": null,
-   "status": "pending"
-  },
-  {
-   "date": "2026-11-30",
-   "league": "SA",
-   "leagueName": "Serie A",
-   "match": "Cagliari — Milan",
-   "model": "elo",
-   "tip": "Victoire Milan",
-   "confidence": 46,
-   "odds": 2.19,
-   "score": null,
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-01",
-   "league": "PL",
-   "leagueName": "Premier League",
-   "match": "Coventry City — Ipswich Town",
-   "model": "poisson",
-   "tip": "Victoire Ipswich Town",
-   "confidence": 40,
-   "odds": 2.5,
-   "score": null,
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-01",
-   "league": "PL",
-   "leagueName": "Premier League",
-   "match": "Coventry City — Ipswich Town",
-   "model": "elo",
-   "tip": "Victoire Coventry City",
-   "confidence": 42,
-   "odds": 2.36,
-   "score": null,
-   "status": "pending"
-  },
   {
    "date": "2026-12-02",
    "league": "PL",
@@ -152,8 +56,8 @@ window.PRONOSTICS_DATA = {
    "match": "Hull City — Nottingham",
    "model": "poisson",
    "tip": "Victoire Hull City",
-   "confidence": 57,
-   "odds": 1.75,
+   "confidence": 58,
+   "odds": 1.74,
    "score": null,
    "status": "pending"
   },
@@ -176,8 +80,8 @@ window.PRONOSTICS_DATA = {
    "match": "Chelsea — Crystal Palace",
    "model": "poisson",
    "tip": "Victoire Chelsea",
-   "confidence": 78,
-   "odds": 1.28,
+   "confidence": 79,
+   "odds": 1.27,
    "score": null,
    "status": "pending"
   },
@@ -200,8 +104,8 @@ window.PRONOSTICS_DATA = {
    "match": "Man City — Leeds United",
    "model": "poisson",
    "tip": "Victoire Man City",
-   "confidence": 36,
-   "odds": 2.75,
+   "confidence": 37,
+   "odds": 2.72,
    "score": null,
    "status": "pending"
   },
@@ -224,8 +128,8 @@ window.PRONOSTICS_DATA = {
    "match": "Aston Villa — Everton",
    "model": "poisson",
    "tip": "Victoire Aston Villa",
-   "confidence": 42,
-   "odds": 2.36,
+   "confidence": 43,
+   "odds": 2.34,
    "score": null,
    "status": "pending"
   },
@@ -249,7 +153,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Brentford",
    "confidence": 43,
-   "odds": 2.35,
+   "odds": 2.33,
    "score": null,
    "status": "pending"
   },
@@ -297,7 +201,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Brighton Hove",
    "confidence": 51,
-   "odds": 1.95,
+   "odds": 1.96,
    "score": null,
    "status": "pending"
   },
@@ -368,8 +272,8 @@ window.PRONOSTICS_DATA = {
    "match": "Tottenham — Fulham",
    "model": "poisson",
    "tip": "Victoire Tottenham",
-   "confidence": 50,
-   "odds": 1.99,
+   "confidence": 51,
+   "odds": 1.98,
    "score": null,
    "status": "pending"
   },
@@ -416,8 +320,8 @@ window.PRONOSTICS_DATA = {
    "match": "Alavés — Espanyol",
    "model": "poisson",
    "tip": "Victoire Alavés",
-   "confidence": 40,
-   "odds": 2.51,
+   "confidence": 39,
+   "odds": 2.57,
    "score": null,
    "status": "pending"
   },
@@ -428,8 +332,8 @@ window.PRONOSTICS_DATA = {
    "match": "Alavés — Espanyol",
    "model": "elo",
    "tip": "Victoire Alavés",
-   "confidence": 49,
-   "odds": 2.03,
+   "confidence": 50,
+   "odds": 2.01,
    "score": null,
    "status": "pending"
   },
@@ -441,7 +345,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Roma",
    "confidence": 68,
-   "odds": 1.48,
+   "odds": 1.47,
    "score": null,
    "status": "pending"
   },
@@ -608,8 +512,8 @@ window.PRONOSTICS_DATA = {
    "match": "Chelsea — Liverpool",
    "model": "poisson",
    "tip": "Victoire Liverpool",
-   "confidence": 51,
-   "odds": 1.97,
+   "confidence": 50,
+   "odds": 1.99,
    "score": null,
    "status": "pending"
   },
@@ -632,8 +536,8 @@ window.PRONOSTICS_DATA = {
    "match": "Man United — Coventry City",
    "model": "poisson",
    "tip": "Victoire Man United",
-   "confidence": 46,
-   "odds": 2.19,
+   "confidence": 41,
+   "odds": 2.45,
    "score": null,
    "status": "pending"
   },
@@ -644,8 +548,8 @@ window.PRONOSTICS_DATA = {
    "match": "Man United — Coventry City",
    "model": "elo",
    "tip": "Victoire Man United",
-   "confidence": 40,
-   "odds": 2.51,
+   "confidence": 37,
+   "odds": 2.72,
    "score": null,
    "status": "pending"
   },
@@ -656,8 +560,8 @@ window.PRONOSTICS_DATA = {
    "match": "Leeds United — Ipswich Town",
    "model": "poisson",
    "tip": "Victoire Leeds United",
-   "confidence": 74,
-   "odds": 1.36,
+   "confidence": 75,
+   "odds": 1.33,
    "score": null,
    "status": "pending"
   },
@@ -668,8 +572,8 @@ window.PRONOSTICS_DATA = {
    "match": "Leeds United — Ipswich Town",
    "model": "elo",
    "tip": "Victoire Leeds United",
-   "confidence": 61,
-   "odds": 1.65,
+   "confidence": 63,
+   "odds": 1.58,
    "score": null,
    "status": "pending"
   },
@@ -681,7 +585,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Bournemouth",
    "confidence": 46,
-   "odds": 2.17,
+   "odds": 2.15,
    "score": null,
    "status": "pending"
   },
@@ -704,7 +608,7 @@ window.PRONOSTICS_DATA = {
    "match": "Aston Villa — Crystal Palace",
    "model": "poisson",
    "tip": "Victoire Aston Villa",
-   "confidence": 69,
+   "confidence": 70,
    "odds": 1.44,
    "score": null,
    "status": "pending"
@@ -729,7 +633,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Brighton Hove",
    "confidence": 67,
-   "odds": 1.48,
+   "odds": 1.49,
    "score": null,
    "status": "pending"
   },
@@ -753,7 +657,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Brentford",
    "confidence": 60,
-   "odds": 1.67,
+   "odds": 1.66,
    "score": null,
    "status": "pending"
   },
@@ -848,7 +752,7 @@ window.PRONOSTICS_DATA = {
    "match": "Barça — Celta",
    "model": "poisson",
    "tip": "Victoire Barça",
-   "confidence": 83,
+   "confidence": 84,
    "odds": 1.2,
    "score": null,
    "status": "pending"
@@ -873,7 +777,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Como 1907",
    "confidence": 71,
-   "odds": 1.41,
+   "odds": 1.4,
    "score": null,
    "status": "pending"
   },
@@ -896,8 +800,8 @@ window.PRONOSTICS_DATA = {
    "match": "Frosinone — Inter",
    "model": "poisson",
    "tip": "Victoire Inter",
-   "confidence": 50,
-   "odds": 2.0,
+   "confidence": 51,
+   "odds": 1.97,
    "score": null,
    "status": "pending"
   },
@@ -921,7 +825,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Napoli",
    "confidence": 72,
-   "odds": 1.38,
+   "odds": 1.39,
    "score": null,
    "status": "pending"
   },
@@ -932,8 +836,8 @@ window.PRONOSTICS_DATA = {
    "match": "Napoli — Lecce",
    "model": "elo",
    "tip": "Victoire Napoli",
-   "confidence": 60,
-   "odds": 1.66,
+   "confidence": 62,
+   "odds": 1.6,
    "score": null,
    "status": "pending"
   },
@@ -1161,7 +1065,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Newcastle",
    "confidence": 63,
-   "odds": 1.59,
+   "odds": 1.58,
    "score": null,
    "status": "pending"
   },
@@ -1185,7 +1089,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Everton",
    "confidence": 42,
-   "odds": 2.37,
+   "odds": 2.36,
    "score": null,
    "status": "pending"
   },
@@ -1208,8 +1112,8 @@ window.PRONOSTICS_DATA = {
    "match": "Tottenham — Arsenal",
    "model": "poisson",
    "tip": "Victoire Arsenal",
-   "confidence": 39,
-   "odds": 2.59,
+   "confidence": 38,
+   "odds": 2.6,
    "score": null,
    "status": "pending"
   },
@@ -1233,7 +1137,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Elche",
    "confidence": 38,
-   "odds": 2.61,
+   "odds": 2.6,
    "score": null,
    "status": "pending"
   },
@@ -1280,8 +1184,8 @@ window.PRONOSTICS_DATA = {
    "match": "Getafe — Valencia",
    "model": "poisson",
    "tip": "Match nul",
-   "confidence": 38,
-   "odds": 2.61,
+   "confidence": 40,
+   "odds": 2.5,
    "score": null,
    "status": "pending"
   },
@@ -1293,7 +1197,7 @@ window.PRONOSTICS_DATA = {
    "model": "elo",
    "tip": "Victoire Getafe",
    "confidence": 43,
-   "odds": 2.35,
+   "odds": 2.33,
    "score": null,
    "status": "pending"
   },
@@ -1328,8 +1232,8 @@ window.PRONOSTICS_DATA = {
    "match": "Genoa — Torino",
    "model": "poisson",
    "tip": "Victoire Torino",
-   "confidence": 36,
-   "odds": 2.76,
+   "confidence": 37,
+   "odds": 2.73,
    "score": null,
    "status": "pending"
   },
@@ -1352,8 +1256,8 @@ window.PRONOSTICS_DATA = {
    "match": "Lazio — Atalanta",
    "model": "poisson",
    "tip": "Victoire Lazio",
-   "confidence": 84,
-   "odds": 1.19,
+   "confidence": 82,
+   "odds": 1.21,
    "score": null,
    "status": "pending"
   },
@@ -1364,8 +1268,8 @@ window.PRONOSTICS_DATA = {
    "match": "Lazio — Atalanta",
    "model": "elo",
    "tip": "Victoire Lazio",
-   "confidence": 70,
-   "odds": 1.43,
+   "confidence": 68,
+   "odds": 1.47,
    "score": null,
    "status": "pending"
   },
@@ -1400,8 +1304,8 @@ window.PRONOSTICS_DATA = {
    "match": "Milan — Parma",
    "model": "poisson",
    "tip": "Victoire Milan",
-   "confidence": 88,
-   "odds": 1.14,
+   "confidence": 87,
+   "odds": 1.15,
    "score": null,
    "status": "pending"
   },
@@ -1412,8 +1316,8 @@ window.PRONOSTICS_DATA = {
    "match": "Milan — Parma",
    "model": "elo",
    "tip": "Victoire Milan",
-   "confidence": 72,
-   "odds": 1.4,
+   "confidence": 73,
+   "odds": 1.37,
    "score": null,
    "status": "pending"
   },
@@ -1472,7 +1376,7 @@ window.PRONOSTICS_DATA = {
    "match": "Sevilla FC — Málaga",
    "model": "poisson",
    "tip": "Victoire Sevilla FC",
-   "confidence": 69,
+   "confidence": 70,
    "odds": 1.44,
    "score": null,
    "status": "pending"
@@ -1496,8 +1400,8 @@ window.PRONOSTICS_DATA = {
    "match": "Venezia FC — Sassuolo",
    "model": "poisson",
    "tip": "Victoire Sassuolo",
-   "confidence": 45,
-   "odds": 2.21,
+   "confidence": 46,
+   "odds": 2.19,
    "score": null,
    "status": "pending"
   },
@@ -1520,8 +1424,8 @@ window.PRONOSTICS_DATA = {
    "match": "Fiorentina — Cagliari",
    "model": "poisson",
    "tip": "Victoire Fiorentina",
-   "confidence": 41,
-   "odds": 2.42,
+   "confidence": 42,
+   "odds": 2.38,
    "score": null,
    "status": "pending"
   },
@@ -1531,9 +1435,9 @@ window.PRONOSTICS_DATA = {
    "leagueName": "Serie A",
    "match": "Fiorentina — Cagliari",
    "model": "elo",
-   "tip": "Victoire Cagliari",
-   "confidence": 36,
-   "odds": 2.77,
+   "tip": "Victoire Fiorentina",
+   "confidence": 34,
+   "odds": 2.93,
    "score": null,
    "status": "pending"
   },
@@ -1616,8 +1520,8 @@ window.PRONOSTICS_DATA = {
    "match": "Udinese — Frosinone",
    "model": "poisson",
    "tip": "Victoire Frosinone",
-   "confidence": 67,
-   "odds": 1.49,
+   "confidence": 68,
+   "odds": 1.48,
    "score": null,
    "status": "pending"
   },
@@ -1783,9 +1687,9 @@ window.PRONOSTICS_DATA = {
    "leagueName": "Premier League",
    "match": "Ipswich Town — Newcastle",
    "model": "poisson",
-   "tip": "Victoire Ipswich Town",
-   "confidence": 39,
-   "odds": 2.56,
+   "tip": "Victoire Newcastle",
+   "confidence": 40,
+   "odds": 2.48,
    "score": null,
    "status": "pending"
   },
@@ -1795,9 +1699,9 @@ window.PRONOSTICS_DATA = {
    "leagueName": "Premier League",
    "match": "Ipswich Town — Newcastle",
    "model": "elo",
-   "tip": "Victoire Ipswich Town",
-   "confidence": 34,
-   "odds": 2.9,
+   "tip": "Victoire Newcastle",
+   "confidence": 37,
+   "odds": 2.73,
    "score": null,
    "status": "pending"
   },
@@ -1809,7 +1713,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Liverpool",
    "confidence": 37,
-   "odds": 2.7,
+   "odds": 2.68,
    "score": null,
    "status": "pending"
   },
@@ -1833,7 +1737,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Brentford",
    "confidence": 57,
-   "odds": 1.74,
+   "odds": 1.75,
    "score": null,
    "status": "pending"
   },
@@ -1857,7 +1761,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Man City",
    "confidence": 68,
-   "odds": 1.47,
+   "odds": 1.46,
    "score": null,
    "status": "pending"
   },
@@ -1880,7 +1784,7 @@ window.PRONOSTICS_DATA = {
    "match": "Levante — Alavés",
    "model": "poisson",
    "tip": "Victoire Alavés",
-   "confidence": 45,
+   "confidence": 46,
    "odds": 2.2,
    "score": null,
    "status": "pending"
@@ -1905,7 +1809,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Villarreal",
    "confidence": 56,
-   "odds": 1.8,
+   "odds": 1.79,
    "score": null,
    "status": "pending"
   },
@@ -1928,7 +1832,7 @@ window.PRONOSTICS_DATA = {
    "match": "Málaga — Barça",
    "model": "poisson",
    "tip": "Victoire Barça",
-   "confidence": 95,
+   "confidence": 96,
    "odds": 1.05,
    "score": null,
    "status": "pending"
@@ -1952,7 +1856,7 @@ window.PRONOSTICS_DATA = {
    "match": "Real Betis — Santander",
    "model": "poisson",
    "tip": "Victoire Real Betis",
-   "confidence": 65,
+   "confidence": 66,
    "odds": 1.53,
    "score": null,
    "status": "pending"
@@ -1976,8 +1880,8 @@ window.PRONOSTICS_DATA = {
    "match": "Cagliari — Venezia FC",
    "model": "poisson",
    "tip": "Victoire Cagliari",
-   "confidence": 51,
-   "odds": 1.97,
+   "confidence": 48,
+   "odds": 2.08,
    "score": null,
    "status": "pending"
   },
@@ -1988,8 +1892,8 @@ window.PRONOSTICS_DATA = {
    "match": "Cagliari — Venezia FC",
    "model": "elo",
    "tip": "Victoire Cagliari",
-   "confidence": 58,
-   "odds": 1.72,
+   "confidence": 56,
+   "odds": 1.78,
    "score": null,
    "status": "pending"
   },
@@ -2001,7 +1905,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Lecce",
    "confidence": 42,
-   "odds": 2.39,
+   "odds": 2.41,
    "score": null,
    "status": "pending"
   },
@@ -2012,8 +1916,8 @@ window.PRONOSTICS_DATA = {
    "match": "Lecce — Sassuolo",
    "model": "elo",
    "tip": "Victoire Lecce",
-   "confidence": 48,
-   "odds": 2.08,
+   "confidence": 45,
+   "odds": 2.21,
    "score": null,
    "status": "pending"
   },
@@ -2024,8 +1928,8 @@ window.PRONOSTICS_DATA = {
    "match": "Como 1907 — Bologna",
    "model": "poisson",
    "tip": "Victoire Como 1907",
-   "confidence": 58,
-   "odds": 1.73,
+   "confidence": 57,
+   "odds": 1.74,
    "score": null,
    "status": "pending"
   },
@@ -2241,7 +2145,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Nottingham",
    "confidence": 40,
-   "odds": 2.49,
+   "odds": 2.51,
    "score": null,
    "status": "pending"
   },
@@ -2264,8 +2168,8 @@ window.PRONOSTICS_DATA = {
    "match": "Brighton Hove — Everton",
    "model": "poisson",
    "tip": "Victoire Brighton Hove",
-   "confidence": 74,
-   "odds": 1.35,
+   "confidence": 75,
+   "odds": 1.34,
    "score": null,
    "status": "pending"
   },
@@ -2288,8 +2192,8 @@ window.PRONOSTICS_DATA = {
    "match": "Arsenal — Bournemouth",
    "model": "poisson",
    "tip": "Victoire Arsenal",
-   "confidence": 56,
-   "odds": 1.78,
+   "confidence": 57,
+   "odds": 1.77,
    "score": null,
    "status": "pending"
   },
@@ -2312,8 +2216,8 @@ window.PRONOSTICS_DATA = {
    "match": "Coventry City — Aston Villa",
    "model": "poisson",
    "tip": "Victoire Aston Villa",
-   "confidence": 45,
-   "odds": 2.23,
+   "confidence": 39,
+   "odds": 2.53,
    "score": null,
    "status": "pending"
   },
@@ -2323,9 +2227,9 @@ window.PRONOSTICS_DATA = {
    "leagueName": "Premier League",
    "match": "Coventry City — Aston Villa",
    "model": "elo",
-   "tip": "Victoire Aston Villa",
-   "confidence": 35,
-   "odds": 2.84,
+   "tip": "Victoire Coventry City",
+   "confidence": 36,
+   "odds": 2.79,
    "score": null,
    "status": "pending"
   },
@@ -2337,7 +2241,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Crystal Palace",
    "confidence": 45,
-   "odds": 2.24,
+   "odds": 2.21,
    "score": null,
    "status": "pending"
   },
@@ -2408,8 +2312,8 @@ window.PRONOSTICS_DATA = {
    "match": "Real Sociedad — Getafe",
    "model": "poisson",
    "tip": "Victoire Real Sociedad",
-   "confidence": 68,
-   "odds": 1.46,
+   "confidence": 67,
+   "odds": 1.49,
    "score": null,
    "status": "pending"
   },
@@ -2421,7 +2325,7 @@ window.PRONOSTICS_DATA = {
    "model": "elo",
    "tip": "Victoire Real Sociedad",
    "confidence": 53,
-   "odds": 1.88,
+   "odds": 1.9,
    "score": null,
    "status": "pending"
   },
@@ -2457,7 +2361,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Roma",
    "confidence": 38,
-   "odds": 2.65,
+   "odds": 2.62,
    "score": null,
    "status": "pending"
   },
@@ -2505,7 +2409,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Fiorentina",
    "confidence": 44,
-   "odds": 2.3,
+   "odds": 2.27,
    "score": null,
    "status": "pending"
   },
@@ -2529,7 +2433,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Milan",
    "confidence": 44,
-   "odds": 2.29,
+   "odds": 2.25,
    "score": null,
    "status": "pending"
   },
@@ -2540,8 +2444,8 @@ window.PRONOSTICS_DATA = {
    "match": "Napoli — Milan",
    "model": "elo",
    "tip": "Victoire Milan",
-   "confidence": 38,
-   "odds": 2.65,
+   "confidence": 40,
+   "odds": 2.5,
    "score": null,
    "status": "pending"
   },
@@ -2624,8 +2528,8 @@ window.PRONOSTICS_DATA = {
    "match": "Hull City — Tottenham",
    "model": "poisson",
    "tip": "Victoire Hull City",
-   "confidence": 38,
-   "odds": 2.6,
+   "confidence": 39,
+   "odds": 2.58,
    "score": null,
    "status": "pending"
   },
@@ -2648,8 +2552,8 @@ window.PRONOSTICS_DATA = {
    "match": "Espanyol — Celta",
    "model": "poisson",
    "tip": "Match nul",
-   "confidence": 39,
-   "odds": 2.59,
+   "confidence": 40,
+   "odds": 2.48,
    "score": null,
    "status": "pending"
   },
@@ -2661,7 +2565,7 @@ window.PRONOSTICS_DATA = {
    "model": "elo",
    "tip": "Victoire Espanyol",
    "confidence": 49,
-   "odds": 2.02,
+   "odds": 2.04,
    "score": null,
    "status": "pending"
   },
@@ -2672,8 +2576,8 @@ window.PRONOSTICS_DATA = {
    "match": "Atalanta — Genoa",
    "model": "poisson",
    "tip": "Victoire Atalanta",
-   "confidence": 54,
-   "odds": 1.85,
+   "confidence": 55,
+   "odds": 1.81,
    "score": null,
    "status": "pending"
   },
@@ -2684,8 +2588,8 @@ window.PRONOSTICS_DATA = {
    "match": "Atalanta — Genoa",
    "model": "elo",
    "tip": "Victoire Atalanta",
-   "confidence": 43,
-   "odds": 2.35,
+   "confidence": 45,
+   "odds": 2.2,
    "score": null,
    "status": "pending"
   },
@@ -2697,7 +2601,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Juventus",
    "confidence": 65,
-   "odds": 1.53,
+   "odds": 1.54,
    "score": null,
    "status": "pending"
   },
@@ -4944,6 +4848,102 @@ window.PRONOSTICS_DATA = {
    "odds": 1.89,
    "score": "1–2",
    "status": "loss"
+  },
+  {
+   "date": "2026-11-30",
+   "league": "PD",
+   "leagueName": "Liga",
+   "match": "Espanyol — Getafe",
+   "model": "poisson",
+   "tip": "Victoire Espanyol",
+   "confidence": 58,
+   "odds": 1.73,
+   "score": "0–0",
+   "status": "loss"
+  },
+  {
+   "date": "2026-11-30",
+   "league": "PD",
+   "leagueName": "Liga",
+   "match": "Espanyol — Getafe",
+   "model": "elo",
+   "tip": "Victoire Espanyol",
+   "confidence": 51,
+   "odds": 1.95,
+   "score": "0–0",
+   "status": "loss"
+  },
+  {
+   "date": "2026-11-30",
+   "league": "SA",
+   "leagueName": "Serie A",
+   "match": "Lecce — Atalanta",
+   "model": "poisson",
+   "tip": "Victoire Atalanta",
+   "confidence": 54,
+   "odds": 1.84,
+   "score": "1–2",
+   "status": "win"
+  },
+  {
+   "date": "2026-11-30",
+   "league": "SA",
+   "leagueName": "Serie A",
+   "match": "Lecce — Atalanta",
+   "model": "elo",
+   "tip": "Victoire Lecce",
+   "confidence": 36,
+   "odds": 2.8,
+   "score": "1–2",
+   "status": "loss"
+  },
+  {
+   "date": "2026-11-30",
+   "league": "SA",
+   "leagueName": "Serie A",
+   "match": "Cagliari — Milan",
+   "model": "poisson",
+   "tip": "Victoire Milan",
+   "confidence": 67,
+   "odds": 1.48,
+   "score": "0–1",
+   "status": "win"
+  },
+  {
+   "date": "2026-11-30",
+   "league": "SA",
+   "leagueName": "Serie A",
+   "match": "Cagliari — Milan",
+   "model": "elo",
+   "tip": "Victoire Milan",
+   "confidence": 46,
+   "odds": 2.19,
+   "score": "0–1",
+   "status": "win"
+  },
+  {
+   "date": "2026-12-01",
+   "league": "PL",
+   "leagueName": "Premier League",
+   "match": "Coventry City — Ipswich Town",
+   "model": "poisson",
+   "tip": "Victoire Ipswich Town",
+   "confidence": 40,
+   "odds": 2.5,
+   "score": "2–0",
+   "status": "loss"
+  },
+  {
+   "date": "2026-12-01",
+   "league": "PL",
+   "leagueName": "Premier League",
+   "match": "Coventry City — Ipswich Town",
+   "model": "elo",
+   "tip": "Victoire Coventry City",
+   "confidence": 42,
+   "odds": 2.36,
+   "score": "2–0",
+   "status": "win"
   }
  ]
 };
