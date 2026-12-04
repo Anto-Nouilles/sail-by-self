@@ -1,6 +1,6 @@
 // Fichier généré par generator/predict.py — ne pas éditer à la main.
 window.PRONOSTICS_DATA = {
- "generatedAt": "2026-12-03 05:56 UTC",
+ "generatedAt": "2026-12-04 06:36 UTC",
  "demo": false,
  "leagues": [
   {
@@ -25,30 +25,6 @@ window.PRONOSTICS_DATA = {
   }
  ],
  "picks": [
-  {
-   "date": "2026-12-03",
-   "league": "PL",
-   "leagueName": "Premier League",
-   "match": "Tottenham — Fulham",
-   "model": "poisson",
-   "tip": "Victoire Tottenham",
-   "confidence": 51,
-   "odds": 1.95,
-   "score": null,
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-03",
-   "league": "PL",
-   "leagueName": "Premier League",
-   "match": "Tottenham — Fulham",
-   "model": "elo",
-   "tip": "Victoire Tottenham",
-   "confidence": 54,
-   "odds": 1.85,
-   "score": null,
-   "status": "pending"
-  },
   {
    "date": "2026-12-04",
    "league": "FL1",
@@ -296,7 +272,7 @@ window.PRONOSTICS_DATA = {
    "match": "Man United — Coventry City",
    "model": "poisson",
    "tip": "Victoire Man United",
-   "confidence": 42,
+   "confidence": 41,
    "odds": 2.41,
    "score": null,
    "status": "pending"
@@ -417,7 +393,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Brentford",
    "confidence": 56,
-   "odds": 1.79,
+   "odds": 1.8,
    "score": null,
    "status": "pending"
   },
@@ -849,7 +825,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Everton",
    "confidence": 42,
-   "odds": 2.38,
+   "odds": 2.41,
    "score": null,
    "status": "pending"
   },
@@ -861,7 +837,7 @@ window.PRONOSTICS_DATA = {
    "model": "elo",
    "tip": "Victoire Everton",
    "confidence": 48,
-   "odds": 2.06,
+   "odds": 2.09,
    "score": null,
    "status": "pending"
   },
@@ -873,7 +849,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Arsenal",
    "confidence": 37,
-   "odds": 2.72,
+   "odds": 2.69,
    "score": null,
    "status": "pending"
   },
@@ -885,7 +861,7 @@ window.PRONOSTICS_DATA = {
    "model": "elo",
    "tip": "Victoire Arsenal",
    "confidence": 39,
-   "odds": 2.59,
+   "odds": 2.56,
    "score": null,
    "status": "pending"
   },
@@ -1497,7 +1473,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Brentford",
    "confidence": 55,
-   "odds": 1.82,
+   "odds": 1.83,
    "score": null,
    "status": "pending"
   },
@@ -1508,8 +1484,8 @@ window.PRONOSTICS_DATA = {
    "match": "Fulham — Brentford",
    "model": "elo",
    "tip": "Victoire Brentford",
-   "confidence": 41,
-   "odds": 2.45,
+   "confidence": 40,
+   "odds": 2.48,
    "score": null,
    "status": "pending"
   },
@@ -2289,7 +2265,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Hull City",
    "confidence": 39,
-   "odds": 2.57,
+   "odds": 2.54,
    "score": null,
    "status": "pending"
   },
@@ -2300,8 +2276,8 @@ window.PRONOSTICS_DATA = {
    "match": "Hull City — Tottenham",
    "model": "elo",
    "tip": "Victoire Hull City",
-   "confidence": 43,
-   "odds": 2.32,
+   "confidence": 44,
+   "odds": 2.29,
    "score": null,
    "status": "pending"
   },
@@ -2374,6 +2350,78 @@ window.PRONOSTICS_DATA = {
    "tip": "Victoire Juventus",
    "confidence": 59,
    "odds": 1.7,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "league": "SA",
+   "leagueName": "Serie A",
+   "match": "Frosinone — Lazio",
+   "model": "poisson",
+   "tip": "Victoire Lazio",
+   "confidence": 59,
+   "odds": 1.69,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "league": "SA",
+   "leagueName": "Serie A",
+   "match": "Frosinone — Lazio",
+   "model": "elo",
+   "tip": "Victoire Lazio",
+   "confidence": 43,
+   "odds": 2.31,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "league": "SA",
+   "leagueName": "Serie A",
+   "match": "Lecce — Inter",
+   "model": "poisson",
+   "tip": "Victoire Inter",
+   "confidence": 84,
+   "odds": 1.2,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "league": "SA",
+   "leagueName": "Serie A",
+   "match": "Lecce — Inter",
+   "model": "elo",
+   "tip": "Victoire Inter",
+   "confidence": 60,
+   "odds": 1.67,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "league": "BL1",
+   "leagueName": "Bundesliga",
+   "match": "Bayern — Bremen",
+   "model": "poisson",
+   "tip": "Victoire Bayern",
+   "confidence": 81,
+   "odds": 1.23,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "league": "BL1",
+   "leagueName": "Bundesliga",
+   "match": "Bayern — Bremen",
+   "model": "elo",
+   "tip": "Victoire Bayern",
+   "confidence": 54,
+   "odds": 1.86,
    "score": null,
    "status": "pending"
   },
@@ -4944,6 +4992,30 @@ window.PRONOSTICS_DATA = {
    "odds": 1.86,
    "score": "2–1",
    "status": "win"
+  },
+  {
+   "date": "2026-12-03",
+   "league": "PL",
+   "leagueName": "Premier League",
+   "match": "Tottenham — Fulham",
+   "model": "poisson",
+   "tip": "Victoire Tottenham",
+   "confidence": 51,
+   "odds": 1.95,
+   "score": "1–1",
+   "status": "loss"
+  },
+  {
+   "date": "2026-12-03",
+   "league": "PL",
+   "leagueName": "Premier League",
+   "match": "Tottenham — Fulham",
+   "model": "elo",
+   "tip": "Victoire Tottenham",
+   "confidence": 54,
+   "odds": 1.85,
+   "score": "1–1",
+   "status": "loss"
   }
  ]
 };
