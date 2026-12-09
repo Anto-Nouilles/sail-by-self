@@ -1,6 +1,6 @@
 // Fichier généré par generator/predict.py — ne pas éditer à la main.
 window.PRONOSTICS_DATA = {
- "generatedAt": "2026-12-08 17:28 UTC",
+ "generatedAt": "2026-12-09 19:44 UTC",
  "demo": false,
  "leagues": [
   {
@@ -25,30 +25,6 @@ window.PRONOSTICS_DATA = {
   }
  ],
  "picks": [
-  {
-   "date": "2026-12-09",
-   "league": "PD",
-   "leagueName": "Liga",
-   "match": "Rayo Vallecano — Athletic",
-   "model": "poisson",
-   "tip": "Victoire Athletic",
-   "confidence": 46,
-   "odds": 2.17,
-   "score": null,
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-09",
-   "league": "PD",
-   "leagueName": "Liga",
-   "match": "Rayo Vallecano — Athletic",
-   "model": "elo",
-   "tip": "Victoire Rayo Vallecano",
-   "confidence": 39,
-   "odds": 2.57,
-   "score": null,
-   "status": "pending"
-  },
   {
    "date": "2026-12-11",
    "league": "FL1",
