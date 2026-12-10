@@ -1,6 +1,6 @@
 // Fichier généré par generator/predict.py — ne pas éditer à la main.
 window.PRONOSTICS_DATA = {
- "generatedAt": "2026-12-09 19:44 UTC",
+ "generatedAt": "2026-12-10 21:39 UTC",
  "demo": false,
  "leagues": [
   {
@@ -56,8 +56,8 @@ window.PRONOSTICS_DATA = {
    "match": "Elche — Sevilla FC",
    "model": "poisson",
    "tip": "Victoire Sevilla FC",
-   "confidence": 55,
-   "odds": 1.82,
+   "confidence": 56,
+   "odds": 1.8,
    "score": null,
    "status": "pending"
   },
@@ -344,8 +344,8 @@ window.PRONOSTICS_DATA = {
    "match": "Levante — Alavés",
    "model": "poisson",
    "tip": "Victoire Alavés",
-   "confidence": 46,
-   "odds": 2.18,
+   "confidence": 47,
+   "odds": 2.15,
    "score": null,
    "status": "pending"
   },
@@ -368,8 +368,8 @@ window.PRONOSTICS_DATA = {
    "match": "Villarreal — Rayo Vallecano",
    "model": "poisson",
    "tip": "Victoire Villarreal",
-   "confidence": 56,
-   "odds": 1.78,
+   "confidence": 62,
+   "odds": 1.6,
    "score": null,
    "status": "pending"
   },
@@ -380,8 +380,8 @@ window.PRONOSTICS_DATA = {
    "match": "Villarreal — Rayo Vallecano",
    "model": "elo",
    "tip": "Victoire Villarreal",
-   "confidence": 50,
-   "odds": 1.99,
+   "confidence": 55,
+   "odds": 1.82,
    "score": null,
    "status": "pending"
   },
@@ -392,7 +392,7 @@ window.PRONOSTICS_DATA = {
    "match": "Málaga — Barça",
    "model": "poisson",
    "tip": "Victoire Barça",
-   "confidence": 96,
+   "confidence": 97,
    "odds": 1.04,
    "score": null,
    "status": "pending"
@@ -416,8 +416,8 @@ window.PRONOSTICS_DATA = {
    "match": "Real Betis — Santander",
    "model": "poisson",
    "tip": "Victoire Real Betis",
-   "confidence": 69,
-   "odds": 1.46,
+   "confidence": 68,
+   "odds": 1.48,
    "score": null,
    "status": "pending"
   },
@@ -824,8 +824,8 @@ window.PRONOSTICS_DATA = {
    "match": "Atleti — Valencia",
    "model": "poisson",
    "tip": "Victoire Atleti",
-   "confidence": 72,
-   "odds": 1.39,
+   "confidence": 71,
+   "odds": 1.4,
    "score": null,
    "status": "pending"
   },
@@ -848,8 +848,8 @@ window.PRONOSTICS_DATA = {
    "match": "Deportivo — Athletic",
    "model": "poisson",
    "tip": "Victoire Athletic",
-   "confidence": 44,
-   "odds": 2.28,
+   "confidence": 52,
+   "odds": 1.92,
    "score": null,
    "status": "pending"
   },
@@ -860,8 +860,8 @@ window.PRONOSTICS_DATA = {
    "match": "Deportivo — Athletic",
    "model": "elo",
    "tip": "Victoire Deportivo",
-   "confidence": 39,
-   "odds": 2.54,
+   "confidence": 34,
+   "odds": 2.92,
    "score": null,
    "status": "pending"
   },
@@ -872,8 +872,8 @@ window.PRONOSTICS_DATA = {
    "match": "Real Sociedad — Getafe",
    "model": "poisson",
    "tip": "Victoire Real Sociedad",
-   "confidence": 65,
-   "odds": 1.55,
+   "confidence": 64,
+   "odds": 1.56,
    "score": null,
    "status": "pending"
   },
@@ -896,8 +896,8 @@ window.PRONOSTICS_DATA = {
    "match": "Real Madrid — Osasuna",
    "model": "poisson",
    "tip": "Victoire Real Madrid",
-   "confidence": 83,
-   "odds": 1.21,
+   "confidence": 82,
+   "odds": 1.22,
    "score": null,
    "status": "pending"
   },
@@ -1112,8 +1112,8 @@ window.PRONOSTICS_DATA = {
    "match": "Espanyol — Celta",
    "model": "poisson",
    "tip": "Victoire Espanyol",
-   "confidence": 42,
-   "odds": 2.4,
+   "confidence": 41,
+   "odds": 2.43,
    "score": null,
    "status": "pending"
   },
@@ -1376,8 +1376,8 @@ window.PRONOSTICS_DATA = {
    "match": "Sevilla FC — Santander",
    "model": "poisson",
    "tip": "Victoire Sevilla FC",
-   "confidence": 69,
-   "odds": 1.45,
+   "confidence": 68,
+   "odds": 1.47,
    "score": null,
    "status": "pending"
   },
@@ -1401,7 +1401,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Espanyol",
    "confidence": 40,
-   "odds": 2.51,
+   "odds": 2.48,
    "score": null,
    "status": "pending"
   },
@@ -1424,8 +1424,8 @@ window.PRONOSTICS_DATA = {
    "match": "Osasuna — Villarreal",
    "model": "poisson",
    "tip": "Victoire Villarreal",
-   "confidence": 50,
-   "odds": 1.99,
+   "confidence": 51,
+   "odds": 1.96,
    "score": null,
    "status": "pending"
   },
@@ -1448,7 +1448,7 @@ window.PRONOSTICS_DATA = {
    "match": "Barça — Real Sociedad",
    "model": "poisson",
    "tip": "Victoire Barça",
-   "confidence": 95,
+   "confidence": 94,
    "odds": 1.06,
    "score": null,
    "status": "pending"
@@ -1760,8 +1760,8 @@ window.PRONOSTICS_DATA = {
    "match": "Rayo Vallecano — Málaga",
    "model": "poisson",
    "tip": "Victoire Rayo Vallecano",
-   "confidence": 65,
-   "odds": 1.54,
+   "confidence": 58,
+   "odds": 1.72,
    "score": null,
    "status": "pending"
   },
@@ -1772,8 +1772,8 @@ window.PRONOSTICS_DATA = {
    "match": "Rayo Vallecano — Málaga",
    "model": "elo",
    "tip": "Victoire Rayo Vallecano",
-   "confidence": 64,
-   "odds": 1.55,
+   "confidence": 60,
+   "odds": 1.65,
    "score": null,
    "status": "pending"
   },
@@ -1784,8 +1784,8 @@ window.PRONOSTICS_DATA = {
    "match": "Celta — Atleti",
    "model": "poisson",
    "tip": "Victoire Atleti",
-   "confidence": 57,
-   "odds": 1.74,
+   "confidence": 58,
+   "odds": 1.72,
    "score": null,
    "status": "pending"
   },
@@ -1809,7 +1809,7 @@ window.PRONOSTICS_DATA = {
    "model": "poisson",
    "tip": "Victoire Levante",
    "confidence": 50,
-   "odds": 2.01,
+   "odds": 1.99,
    "score": null,
    "status": "pending"
   },
@@ -1832,8 +1832,8 @@ window.PRONOSTICS_DATA = {
    "match": "Alavés — Elche",
    "model": "poisson",
    "tip": "Victoire Alavés",
-   "confidence": 57,
-   "odds": 1.76,
+   "confidence": 56,
+   "odds": 1.79,
    "score": null,
    "status": "pending"
   },
@@ -1856,8 +1856,8 @@ window.PRONOSTICS_DATA = {
    "match": "Deportivo — Real Madrid",
    "model": "poisson",
    "tip": "Victoire Real Madrid",
-   "confidence": 71,
-   "odds": 1.4,
+   "confidence": 72,
+   "odds": 1.39,
    "score": null,
    "status": "pending"
   },
@@ -2096,8 +2096,8 @@ window.PRONOSTICS_DATA = {
    "match": "Athletic — Real Betis",
    "model": "poisson",
    "tip": "Victoire Athletic",
-   "confidence": 42,
-   "odds": 2.36,
+   "confidence": 49,
+   "odds": 2.02,
    "score": null,
    "status": "pending"
   },
@@ -2108,8 +2108,8 @@ window.PRONOSTICS_DATA = {
    "match": "Athletic — Real Betis",
    "model": "elo",
    "tip": "Victoire Athletic",
-   "confidence": 34,
-   "odds": 2.91,
+   "confidence": 39,
+   "odds": 2.53,
    "score": null,
    "status": "pending"
   },
@@ -5856,6 +5856,30 @@ window.PRONOSTICS_DATA = {
    "odds": 2.93,
    "score": "3–1",
    "status": "win"
+  },
+  {
+   "date": "2026-12-09",
+   "league": "PD",
+   "leagueName": "Liga",
+   "match": "Rayo Vallecano — Athletic",
+   "model": "poisson",
+   "tip": "Victoire Athletic",
+   "confidence": 46,
+   "odds": 2.17,
+   "score": "0–5",
+   "status": "win"
+  },
+  {
+   "date": "2026-12-09",
+   "league": "PD",
+   "leagueName": "Liga",
+   "match": "Rayo Vallecano — Athletic",
+   "model": "elo",
+   "tip": "Victoire Rayo Vallecano",
+   "confidence": 39,
+   "odds": 2.57,
+   "score": "0–5",
+   "status": "loss"
   }
  ]
 };
