@@ -1,6 +1,6 @@
 // Fichier généré par generator/predict.py — ne pas éditer à la main.
 window.PRONOSTICS_DATA = {
- "generatedAt": "2026-12-16 01:45 UTC",
+ "generatedAt": "2026-12-16 16:30 UTC",
  "demo": false,
  "leagues": [
   {
