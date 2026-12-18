@@ -1,6 +1,6 @@
 // Fichier généré par generator/predict.py — ne pas éditer à la main.
 window.PRONOSTICS_DATA = {
- "generatedAt": "2026-12-17 12:07 UTC",
+ "generatedAt": "2026-12-18 11:47 UTC",
  "demo": false,
  "leagues": [
   {
@@ -646,6 +646,30 @@ window.PRONOSTICS_DATA = {
    "tip": "Victoire Atleti",
    "confidence": 50,
    "odds": 2.0,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "league": "PD",
+   "leagueName": "Liga",
+   "match": "Getafe — Levante",
+   "model": "poisson",
+   "tip": "Victoire Levante",
+   "confidence": 54,
+   "odds": 1.84,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "league": "PD",
+   "leagueName": "Liga",
+   "match": "Getafe — Levante",
+   "model": "elo",
+   "tip": "Victoire Getafe",
+   "confidence": 39,
+   "odds": 2.55,
    "score": null,
    "status": "pending"
   },
@@ -1414,6 +1438,30 @@ window.PRONOSTICS_DATA = {
    "tip": "Victoire Chelsea",
    "confidence": 43,
    "odds": 2.34,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-01",
+   "league": "PL",
+   "leagueName": "Premier League",
+   "match": "Leeds United — Everton",
+   "model": "poisson",
+   "tip": "Victoire Leeds United",
+   "confidence": 58,
+   "odds": 1.74,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-01",
+   "league": "PL",
+   "leagueName": "Premier League",
+   "match": "Leeds United — Everton",
+   "model": "elo",
+   "tip": "Victoire Leeds United",
+   "confidence": 55,
+   "odds": 1.81,
    "score": null,
    "status": "pending"
   },
