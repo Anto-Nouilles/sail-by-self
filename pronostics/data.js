@@ -1,6 +1,6 @@
 // Fichier généré par generator/predict.py — ne pas éditer à la main.
 window.PRONOSTICS_DATA = {
- "generatedAt": "2026-12-24 12:58 UTC",
+ "generatedAt": "2026-12-25 12:51 UTC",
  "demo": false,
  "leagues": [
   {
@@ -1922,28 +1922,52 @@ window.PRONOSTICS_DATA = {
    "status": "pending"
   },
   {
-   "date": "2026-12-03",
-   "league": "PL",
-   "leagueName": "Premier League",
-   "match": "Tottenham — Fulham",
+   "date": "2027-01-08",
+   "league": "PD",
+   "leagueName": "Liga",
+   "match": "Elche — Getafe",
    "model": "poisson",
-   "tip": "Victoire Tottenham",
-   "confidence": 51,
-   "odds": 1.95,
-   "score": "1–1",
-   "status": "loss"
+   "tip": "Victoire Elche",
+   "confidence": 48,
+   "odds": 2.07,
+   "score": null,
+   "status": "pending"
   },
   {
-   "date": "2026-12-03",
-   "league": "PL",
-   "leagueName": "Premier League",
-   "match": "Tottenham — Fulham",
+   "date": "2027-01-08",
+   "league": "PD",
+   "leagueName": "Liga",
+   "match": "Elche — Getafe",
    "model": "elo",
-   "tip": "Victoire Tottenham",
-   "confidence": 54,
-   "odds": 1.85,
-   "score": "1–1",
-   "status": "loss"
+   "tip": "Victoire Elche",
+   "confidence": 43,
+   "odds": 2.31,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-08",
+   "league": "BL1",
+   "leagueName": "Bundesliga",
+   "match": "Dortmund — Mainz",
+   "model": "poisson",
+   "tip": "Victoire Dortmund",
+   "confidence": 72,
+   "odds": 1.39,
+   "score": null,
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-08",
+   "league": "BL1",
+   "leagueName": "Bundesliga",
+   "match": "Dortmund — Mainz",
+   "model": "elo",
+   "tip": "Victoire Dortmund",
+   "confidence": 61,
+   "odds": 1.64,
+   "score": null,
+   "status": "pending"
   },
   {
    "date": "2026-12-04",
